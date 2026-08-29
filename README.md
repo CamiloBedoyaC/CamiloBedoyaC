@@ -1,16 +1,15 @@
-## Hi there 👋
+## Proyectos destacados
 
-<!--
-**CamiloBedoyaC/CamiloBedoyaC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌧️ Microfísica de precipitación con disdrómetro SIATA y NOAA
 
-Here are some ideas to get you started:
+Proyecto desarrollado conjuntamente con
+[@LindaCatalina](https://github.com/LindaCatalina).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Análisis reproducible de 167,3 millones de gotas registradas por el
+disdrómetro SIATA 417 en Santa Elena, integrado con OMEGA y CHI del
+NCEP/NCAR Reanalysis 1.
+
+*Tecnologías:* Python, pandas, NumPy, xarray, Cartopy, Matplotlib,
+procesamiento incremental y GitHub Actions.
+
+[Ver el proyecto, metodología y resultados](https://github.com/LindaCatalina/siata-disdrometer-rainfall-microphysics)
