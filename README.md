@@ -29,9 +29,9 @@ Comparamos ERA5-Land con 12 modelos CMIP6, corregimos sesgos históricos y anali
 
 ### 🌍 Estabilidad atmosférica tropical durante la MJO
 
-Análisis reproducible de **33.096 registros diarios de radiosondeo entre 1980 y 2025** para estudiar cómo cambia la estabilidad de la atmósfera tropical durante las ocho fases de la MJO en Palau y Chuuk.
+Análisis reproducible de 33.096 registros diarios de radiosondeo entre 1980 y 2025 para estudiar cómo cambia la estabilidad de la atmósfera tropical durante las ocho fases de la MJO en Palau y Chuuk.
 
-**Resultado principal:** las dos estaciones muestran una transición desde anomalías negativas de estabilidad en las fases iniciales hacia anomalías positivas durante las fases 4–6, aunque el momento del máximo cambia según la ubicación.
+Resultado principal: las dos estaciones muestran una transición desde anomalías negativas de estabilidad en las fases iniciales hacia anomalías positivas durante las fases 4–6, aunque el momento del máximo cambia según la ubicación.
 
 *Tecnologías:* Python, pandas, NumPy, Matplotlib, Plotly, Cartopy, Jupyter, procesamiento incremental, series de tiempo y validación reproducible.
 
