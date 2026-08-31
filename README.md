@@ -27,3 +27,18 @@ Comparamos ERA5-Land con 12 modelos CMIP6, corregimos sesgos históricos y anali
 *Habilidades aplicadas:* análisis climatológico, evaluación de modelos, Quantile Mapping, percentiles P10–P50–P90, interpretación de ensembles y comunicación de riesgo climático.
 
 [Explorar metodología, resultados y código reproducible →](https://github.com/LindaCatalina/jemeiwaa-wind-energy-climate-risk)
+
+---
+
+### 🌍 Estabilidad atmosférica tropical durante la MJO
+
+Proyecto desarrollado conjuntamente con [@LindaCatalina](https://github.com/LindaCatalina).
+
+Análisis reproducible de **33.096 registros diarios de radiosondeo entre 1980 y 2025** para estudiar cómo cambia la estabilidad de la atmósfera tropical durante las ocho fases de la MJO en Palau y Chuuk.
+
+**Resultado principal:** las dos estaciones muestran una transición desde anomalías negativas de estabilidad en las fases iniciales hacia anomalías positivas durante las fases 4–6, aunque el momento del máximo cambia según la ubicación.
+
+*Tecnologías:* Python, pandas, NumPy, Matplotlib, Plotly, Cartopy, Jupyter, procesamiento incremental, series de tiempo y validación reproducible.
+
+[Ver el proyecto, metodología y resultados](https://github.com/CamiloBedoyaC/mjo-atmospheric-stability) ·
+[Explorar la visualización interactiva](https://camilobedoyac.github.io/mjo-atmospheric-stability/hist-unificado-site/hist_unificado.html)
