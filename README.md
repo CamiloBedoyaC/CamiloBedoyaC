@@ -13,6 +13,22 @@ Análisis reproducible de 33.096 registros diarios de radiosondeo entre 1980 y 2
 
 ---
 
+### 💧 Modelación hidrológica reproducible en CAMELS-US
+
+*Hidrología computacional · modelación lluvia–escorrentía · calibración multi-algoritmo · validación temporal*
+
+Implementación reproducible de un modelo hidrológico conceptual de dos tanques para la cuenca del río Sopchoppy, Florida. El proyecto compara los forzamientos meteorológicos Daymet y NLDAS, y calibra sus parámetros mediante Differential Evolution y Dual Annealing.
+
+*Resultado principal:* la combinación Daymet + Differential Evolution obtuvo el mejor desempeño en el periodo de validación independiente 2000–2009, con un NSE de 0.603. El análisis de crecientes también mostró el compromiso entre mejorar la representación de caudales extremos y conservar el desempeño global del modelo.
+
+*Tecnologías y habilidades aplicadas:* Python 3.12, pandas, NumPy, SciPy, Matplotlib, Plotly, CAMELS-US, análisis de series de tiempo, modelación hidrológica, optimización global, métricas NSE y KGE, balance hídrico, pruebas unitarias, GitHub Actions e investigación reproducible.
+
+*Proyecto desarrollado junto a [Linda Catalina Correa Lozano](https://github.com/LindaCatalina).*
+
+[Ver el proyecto, metodología y resultados](https://github.com/CamiloBedoyaC/modelo-hidrologico-sopchoppy) · [Explorar el reporte interactivo](https://camilobedoyac.github.io/modelo-hidrologico-sopchoppy/)
+
+---
+
 ### 🌬️ Riesgo climático para generación eólica en La Guajira
 
 *Análisis climatológico · CMIP6 · corrección de sesgo · escenarios futuros*
