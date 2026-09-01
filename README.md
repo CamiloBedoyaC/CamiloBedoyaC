@@ -23,7 +23,7 @@ Implementación reproducible de un modelo hidrológico conceptual de dos tanques
 
 *Tecnologías y habilidades aplicadas:* Python 3.12, pandas, NumPy, SciPy, Matplotlib, Plotly, CAMELS-US, análisis de series de tiempo, modelación hidrológica, optimización global, métricas NSE y KGE, balance hídrico, pruebas unitarias, GitHub Actions e investigación reproducible.
 
-[Ver el proyecto, metodología y resultados](https://github.com/CamiloBedoyaC/modelo-hidrologico-sopchoppy) · [Explorar el reporte interactivo](https://camilobedoyac.github.io/modelo-hidrologico-sopchoppy/)
+[Ver el proyecto, metodología y resultados](https://github.com/CamiloBedoyaC/modelo-hidrologico) · [Explorar el reporte interactivo](https://camilobedoyac.github.io/modelo-hidrologico/informe/reporte_tarea1_interactivo.html)
 
 ---
 
