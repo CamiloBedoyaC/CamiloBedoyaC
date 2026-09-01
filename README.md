@@ -13,19 +13,6 @@ Análisis reproducible de 33.096 registros diarios de radiosondeo entre 1980 y 2
 
 ---
 
-### 🌧️ Microfísica de precipitación con disdrómetro SIATA y NOAA
-
-Análisis reproducible de 167,3 millones de gotas registradas por el
-disdrómetro SIATA 417 en Santa Elena, integrado con OMEGA y CHI del
-NCEP/NCAR Reanalysis 1.
-
-*Tecnologías:* Python, pandas, NumPy, xarray, Cartopy, Matplotlib,
-procesamiento incremental y GitHub Actions.
-
-[Ver el proyecto, metodología y resultados](https://github.com/LindaCatalina/siata-disdrometer-rainfall-microphysics)
-
----
-
 ### 🌬️ Riesgo climático para generación eólica en La Guajira
 
 *Análisis climatológico · CMIP6 · corrección de sesgo · escenarios futuros*
@@ -37,5 +24,22 @@ Comparamos ERA5-Land con 12 modelos CMIP6, corregimos sesgos históricos y anali
 *Habilidades aplicadas:* análisis climatológico, evaluación de modelos, Quantile Mapping, percentiles P10–P50–P90, interpretación de ensembles y comunicación de riesgo climático.
 
 [Explorar metodología, resultados y código reproducible →](https://github.com/LindaCatalina/jemeiwaa-wind-energy-climate-risk)
+
+---
+
+### 🌧️ Microfísica de precipitación con disdrómetro SIATA y NOAA
+
+Análisis reproducible de 167,3 millones de gotas registradas por el
+disdrómetro SIATA 417 en Santa Elena, integrado con OMEGA y CHI del
+NCEP/NCAR Reanalysis 1.
+
+*Tecnologías:* Python, pandas, NumPy, xarray, Cartopy, Matplotlib,
+procesamiento incremental y GitHub Actions.
+
+[Ver el proyecto, metodología y resultados](https://github.com/LindaCatalina/siata-disdrometer-rainfall-microphysics)
+
+
+
+
 
 
